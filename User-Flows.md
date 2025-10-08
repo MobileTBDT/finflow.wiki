@@ -1,7 +1,3 @@
-<h1>Create and include user flow diagrams for at least two of the most crucial MVP features.</h1>
-
-<h1>Show how typical users will interact with these features step-by-step.</h1>
-
 **Luồng 1: Thiết lập ngân sách tháng lần đầu**
 
 > Người dùng mở ứng dụng -> Đăng nhập/Đăng ký -> Màn hình chính (hiện thông báo "Bắt đầu tạo ngân sách") -> Nhấn nút "Tạo ngân sách" -> Màn hình "Ngân sách tháng" -> Nhập tổng số tiền ngân sách -> Ứng dụng hiển thị các danh mục mặc định (Ăn uống, Đi lại,...) -> Người dùng chỉnh sửa % hoặc số tiền cho từng danh mục -> Tổng phân bổ = 100% -> Nhấn "Lưu" -> Quay lại Màn hình chính (hiển thị tóm tắt ngân sách).
