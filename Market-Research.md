@@ -1,5 +1,5 @@
 <html><body>
-<!--StartFragment--><html><head></head><body><h1>2.2. Nghiên cứu thị trường</h1>
+<!--StartFragment--><html><head></head><body><h1>Nghiên cứu thị trường</h1>
 <p>Dưới đây là tóm tắt 5 ứng dụng quản lý chi tiêu phổ biến và cơ hội cho FinFlow. Mình đã nghiên cứu kĩ, so sánh điểm mạnh, điểm yếu của từng app để tìm ra chỗ đứng cho FinFlow nhé!</p>
 <h2>So sánh các ứng dụng quản lý chi tiêu</h2>
 
