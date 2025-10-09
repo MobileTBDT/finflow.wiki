@@ -21,9 +21,9 @@ FinFlow được xây dựng nhằm **giúp người dùng cá nhân theo dõi, 
 
 ## 📖 Mục lục
 Wiki của FinFlow được tổ chức theo 5 phần:
-- [[1-Project-Overview]]
-- [[2-Market-Research]]
-- [[3-Business-Canvas]]
-- [[4-MVP-Features]]
-- [[5-User-Flows]]
+- [[1-Project Overview]]
+- [[2-Market Research]]
+- [[3-Business Canvas]]
+- [[4-MVP Features]]
+- [[5-User Flows]]
 
