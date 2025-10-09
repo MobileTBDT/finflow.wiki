@@ -94,7 +94,7 @@ Timo Digital Bank | Tích hợp quản lý chi tiêu trong app ngân hàng số 
 <ul>
 <li><strong>Đơn giản hóa trải nghiệm</strong>: Các ứng dụng như Money Lover hay Wallet có quá nhiều tính năng, khiến người mới dễ "ngộp". FinFlow nên tập trung vào 3 bước cốt lõi: lập ngân sách, ghi chép, báo cáo. Giao diện tối giản, dễ tiếp cận, nhắm đến người dùng trẻ, giúp họ set up tài chính trong 2 phút.  </li>
 <li><strong>Ngân sách chủ động</strong>: Không như MISA hay Timo chỉ ghi chép bị động, FinFlow có thể cho phép người dùng phân bổ ngân sách từ đầu tháng (theo tỷ lệ hoặc số tiền cụ thể), giúp kiểm soát chi tiêu hiệu quả hơn.  </li>
-<li><strong>Tiềm năng mở rộng</strong>: Với thị trường fintech Việt Nam dự kiến đạt 50 tỷ USD vào 2030 (theo Yahoo Finance) và app tài chính tăng trưởng 84%, FinFlow có cơ hội lớn với Gen Z qua quảng cáo TikTok/Facebook. Giao diện dễ dùng sẽ giảm tỷ lệ người dùng bỏ app. Doanh thu có thể đến từ gói premium với báo cáo xịn hơn và cố vấn AI cá nhân hóa.</li>
+<li><strong>Tiềm năng mở rộng</strong>: Với thị trường fintech Việt Nam dự kiến đạt 50 tỷ USD vào 2030 (theo Yahoo Finance) và app tài chính tăng trưởng 84%, FinFlow có cơ hội lớn với Gen Z qua quảng cáo TikTok/Facebook. Giao diện dễ dùng sẽ giảm tỷ lệ người dùng bỏ app. Doanh thu có thể đến từ gói premium với các chức năng báo cáo và phân tích nâng cao.</li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html>
