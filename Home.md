@@ -15,9 +15,9 @@ FinFlow được xây dựng nhằm **giúp người dùng cá nhân theo dõi, 
   - **Cá nhân hóa**: đặt ngân sách chi tiêu phù hợp từng người.
 
 ## 🎯 Mục tiêu
-- **Chi tiêu có kế hoạch và kỷ luật**
-- **Hiểu rõ thói quen chi tiêu**
-- **Chủ động về tài chính**
+- ⏳**Chi tiêu có kế hoạch và kỷ luật**
+- 🛀**Hiểu rõ thói quen chi tiêu**
+- 🔖**Chủ động về tài chính**
 
 ## 📖 Mục lục
 Wiki của FinFlow được tổ chức theo 5 phần:
