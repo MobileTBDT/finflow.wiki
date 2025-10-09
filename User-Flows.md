@@ -4,7 +4,7 @@
 Giúp người dùng mới dễ dàng thiết lập kế hoạch chi tiêu hàng tháng, phân bổ ngân sách cho từng danh mục một cách trực quan để có thể chủ động quản lý tài chính ngay từ đầu.
 
 **🖼️ Sơ đồ luồng**
-<img width="1411" height="832" alt="UserFlow(1) drawio" src="https://github.com/user-attachments/assets/7a913939-4277-424b-b96b-0538c966bae9" />
+<img alt="UserFlow(1) drawio" src="https://github.com/user-attachments/assets/7a913939-4277-424b-b96b-0538c966bae9" />
 *Hình 1. User Flow – Thiết lập ngân sách*
 
 **🧩 Mô tả luồng**
@@ -49,7 +49,7 @@ Cho phép người dùng ghi lại một khoản chi tiêu một cách nhanh ch�
 **🖼️ Sơ đồ luồng**
 
 *Hình 2. User Flow – Ghi chép chi tiêu*
-<img width="1411" height="831" alt="User Flow(2) drawio" src="https://github.com/user-attachments/assets/416728f0-400a-45f8-b454-9513092ab1c5" />
+<img alt="User Flow(2) drawio" src="https://github.com/user-attachments/assets/416728f0-400a-45f8-b454-9513092ab1c5" />
 
 **🧩 Mô tả luồng**
 
@@ -95,7 +95,7 @@ Cung cấp cho người dùng một cái nhìn tổng quan, trực quan về tì
 **🖼️ Sơ đồ luồng**
 
 *Hình 3. User Flow – Xem Báo cáo*
-<img width="1412" height="832" alt="User Flow(3) drawio" src="https://github.com/user-attachments/assets/630910de-6cdb-4271-8763-c5c4d72c4223" />
+<img alt="User Flow(3) drawio" src="https://github.com/user-attachments/assets/630910de-6cdb-4271-8763-c5c4d72c4223" />
 
 **🧩 Mô tả luồng**
 
