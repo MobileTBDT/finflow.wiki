@@ -1,5 +1,4 @@
 <html><body>
-<!--StartFragment--><html><head></head><body><h1>Nghiên cứu thị trường các ứng dụng quản lý chi tiêu</h1>
 <p>Dưới đây là phân tích chi tiết từng ứng dụng quản lý chi tiêu phổ biến, bao gồm điểm mạnh, điểm yếu, và cơ hội cho FinFlow.
 <h2>Phân tích chi tiết từng ứng dụng</h2>
 <h3>1. Money Lover</h3>
