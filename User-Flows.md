@@ -1,4 +1,4 @@
-### **1. User Flow: Thiết lập ngân sách tháng lần đầu**
+### **1. User Flow: 🐖 Thiết lập ngân sách tháng lần đầu**
 
 **🎯 Mục tiêu**
 Giúp người dùng mới dễ dàng thiết lập kế hoạch chi tiêu hàng tháng, phân bổ ngân sách cho từng danh mục một cách trực quan để có thể chủ động quản lý tài chính ngay từ đầu.
@@ -40,7 +40,7 @@ Giúp người dùng mới dễ dàng thiết lập kế hoạch chi tiêu hàng
 
 ---
 
-### **2. User Flow: Ghi chép một khoản chi tiêu mới**
+### **2. User Flow: 📝 Ghi chép một khoản chi tiêu mới**
 
 **🎯 Mục tiêu**
 Cho phép người dùng ghi lại một khoản chi tiêu một cách nhanh chóng và dễ dàng, giúp cập nhật số dư ngân sách theo thời gian thực và duy trì thói quen theo dõi tài chính.
@@ -84,7 +84,7 @@ Cho phép người dùng ghi lại một khoản chi tiêu một cách nhanh ch�
 
 ---
 
-### **3. User Flow: Xem Báo cáo chi tiêu**
+### **3. User Flow: 📈 Xem Báo cáo chi tiêu**
 
 **🎯 Mục tiêu**
 Cung cấp cho người dùng một cái nhìn tổng quan, trực quan về tình hình chi tiêu của họ thông qua biểu đồ và số liệu, giúp họ nhận biết thói quen tiêu dùng và phát hiện các danh mục vượt ngân sách.
