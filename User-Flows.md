@@ -5,7 +5,6 @@ Giúp người dùng mới dễ dàng thiết lập kế hoạch chi tiêu hàng
 
 **🖼️ Sơ đồ luồng**
 <img alt="UserFlow(1) drawio" src="https://github.com/user-attachments/assets/7a913939-4277-424b-b96b-0538c966bae9" />
-*Hình 1. User Flow – Thiết lập ngân sách*
 
 **🧩 Mô tả luồng**
 
@@ -47,8 +46,6 @@ Giúp người dùng mới dễ dàng thiết lập kế hoạch chi tiêu hàng
 Cho phép người dùng ghi lại một khoản chi tiêu một cách nhanh chóng và dễ dàng, giúp cập nhật số dư ngân sách theo thời gian thực và duy trì thói quen theo dõi tài chính.
 
 **🖼️ Sơ đồ luồng**
-
-*Hình 2. User Flow – Ghi chép chi tiêu*
 <img alt="User Flow(2) drawio" src="https://github.com/user-attachments/assets/416728f0-400a-45f8-b454-9513092ab1c5" />
 
 **🧩 Mô tả luồng**
@@ -93,9 +90,8 @@ Cho phép người dùng ghi lại một khoản chi tiêu một cách nhanh ch�
 Cung cấp cho người dùng một cái nhìn tổng quan, trực quan về tình hình chi tiêu của họ thông qua biểu đồ và số liệu, giúp họ nhận biết thói quen tiêu dùng và phát hiện các danh mục vượt ngân sách.
 
 **🖼️ Sơ đồ luồng**
+<img alt="User Flow(3) drawio" src="https://github.com/user-attachments/assets/bef9c51a-5e5e-431f-9c87-c015ff3d3b6c" />
 
-*Hình 3. User Flow – Xem Báo cáo*
-<img alt="User Flow(3) drawio" src="https://github.com/user-attachments/assets/630910de-6cdb-4271-8763-c5c4d72c4223" />
 
 **🧩 Mô tả luồng**
 
